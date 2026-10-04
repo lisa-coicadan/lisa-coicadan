@@ -41,7 +41,7 @@ Mix of academic and personal projects completed during the 2025/2026 school year
 
 - **Dataiku Core Designer** — [Certificate](https://verify.skilljar.com/c/sjut9bsk8di4) 17/01/2026
 - **Claude Code in Action** — [Certificate](https://verify.skilljar.com/c/xd4mgmvk8cia) 29/07/2026
-- **Claude Code Foundation Architect** — scheduled late September 2026
+- **Claude Code Foundation Architect** — scheduled soon
 
 ---
 
